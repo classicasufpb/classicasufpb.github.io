@@ -1,4 +1,4 @@
-# classicasufpb.github.io
+# Clássicas UFPB
 Repositório de projetos e recursos do curso de Letras Clássicas (UFPB, Brasil)
 
 [Catálogo BEC: Biblioteca de Estudos Clássicos](http)
